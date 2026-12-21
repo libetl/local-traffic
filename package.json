@@ -32,7 +32,7 @@
   "devDependencies": {
     "@types/node": "^26.6.12",
     "terser": "^5.51.4",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "bin": {
     "local-traffic": "dist/local-traffic.js"
