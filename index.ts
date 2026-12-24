@@ -2633,6 +2633,8 @@ const filePage = (
                     ? "image/svg+xml"
                     : file.endsWith(".js") || file.endsWith(".jsx")
                     ? "application/javascript"
+                    : file.endsWith(".wasm")
+                    ? "application/wasm"
                     : file.endsWith(".json")
                     ? "application/json"
                     : file.endsWith(".css")
